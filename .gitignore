@@ -1,0 +1,23 @@
+# Python
+venv/
+**/venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Secrets
+.env
+*.pem
+*.key
+.aws/
+
+# Jenkins runtime data
+jenkins_home/
+**/jenkins_home/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
